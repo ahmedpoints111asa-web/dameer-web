@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ضمير | امتحانات أونلاين بلا كاميرا</title>
+<meta name="theme-color" content="#4f46e5">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%234f46e5'/%3E%3Cpath d='M32 14l16 6v12c0 10-7 16-16 19-9-3-16-9-16-19V20z' fill='none' stroke='%23fff' stroke-width='4' stroke-linejoin='round'/%3E%3Cpath d='M24 33l6 6 11-12' fill='none' stroke='%23fff' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap">
+<style>
+:root{--bg:#f4f5fb;--card:#fff;--ink:#12122b;--mut:#6b6f8d;--pri:#4f46e5;--pri2:#7c3aed;--ok:#16a34a;--bad:#dc2626;--warn:#f59e0b;--line:#e6e8f4;--sh:0 10px 30px -12px rgba(40,40,120,.25)}
+[data-t=dark]{--bg:#0e0f1f;--card:#171936;--ink:#eceefe;--mut:#9a9fc6;--line:#2a2d55;--sh:0 10px 30px -12px #000}
+*{box-sizing:border-box}body{margin:0;font-family:Cairo,system-ui,Tahoma,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+button,input,select,textarea{font:inherit;color:inherit}
+.top{position:sticky;top:0;z-index:10;display:flex;align-items:center;gap:12px;padding:12px 20px;background:color-mix(in srgb,var(--card) 85%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:22px;cursor:pointer}
+.logo i{width:36px;height:36px;border-radius:11px;background:linear-gradient(135deg,var(--pri),var(--pri2));display:grid;place-items:center}
+.logo svg{width:22px;height:22px}.sp{flex:1}
+.wrap{max-width:1000px;margin:0 auto;padding:22px 16px 80px}
+.hero{border-radius:28px;padding:48px 28px;color:#fff;background:radial-gradient(900px 300px at 80% -20%,#a78bfa88,transparent),linear-gradient(135deg,#4338ca,#7c3aed 60%,#db2777);box-shadow:var(--sh);text-align:center}
+.hero h1{margin:0 0 10px;font-size:clamp(30px,6vw,52px);font-weight:800}.hero p{margin:0 auto 26px;max-width:620px;opacity:.92;font-size:18px}
+.grid{display:grid;gap:16px}.g2{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}.g3{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px;box-shadow:var(--sh)}
+.card h3{margin:0 0 8px}.mut{color:var(--mut)}.ic{font-size:30px}
+.btn{border:0;cursor:pointer;border-radius:14px;padding:11px 20px;font-weight:700;background:linear-gradient(135deg,var(--pri),var(--pri2));color:#fff;box-shadow:0 8px 18px -8px var(--pri);transition:.15s}
+.btn:hover{transform:translateY(-1px)}.btn:disabled{opacity:.5;cursor:default;transform:none}
+.btn.sec{background:var(--card);color:var(--ink);border:1px solid var(--line);box-shadow:none}.btn.w{background:#fff;color:#4338ca}.btn.bad{background:var(--bad)}.btn.sm{padding:6px 12px;font-size:14px}
+input,select,textarea{width:100%;padding:11px 14px;border-radius:12px;border:1px solid var(--line);background:var(--card);outline:none}
+input:focus,textarea:focus,select:focus{border-color:var(--pri);box-shadow:0 0 0 3px #4f46e533}
+label{display:block;font-weight:600;margin:12px 0 5px;font-size:14px}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.tabs{display:flex;gap:6px;background:var(--card);border:1px solid var(--line);padding:5px;border-radius:16px;margin-bottom:18px;overflow:auto}
+.tabs button{flex:1;border:0;background:none;padding:9px 14px;border-radius:12px;cursor:pointer;font-weight:700;color:var(--mut);white-space:nowrap}.tabs button.on{background:linear-gradient(135deg,var(--pri),var(--pri2));color:#fff}
+.pill{display:inline-block;padding:2px 11px;border-radius:99px;font-size:13px;font-weight:700;background:#4f46e51a;color:var(--pri)}.pill.ok{background:#16a34a1f;color:var(--ok)}.pill.bad{background:#dc26261f;color:var(--bad)}.pill.warn{background:#f59e0b24;color:#b45309}
+table{width:100%;border-collapse:collapse}th,td{text-align:right;padding:10px 8px;border-bottom:1px solid var(--line)}th{color:var(--mut);font-size:13px}
+.code{font-family:ui-monospace,monospace;letter-spacing:3px;font-size:26px;font-weight:800;color:var(--pri);direction:ltr;display:inline-block}
+.bar{height:10px;background:var(--line);border-radius:9px;overflow:hidden}.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--pri),var(--pri2))}
+.opt{display:block;width:100%;text-align:right;padding:12px 16px;margin:8px 0;border-radius:14px;border:2px solid var(--line);background:var(--card);cursor:pointer;font-weight:600}.opt.on{border-color:var(--pri);background:#4f46e514}
+.opt.good{border-color:var(--ok);background:#16a34a1a}.opt.wrong{border-color:var(--bad);background:#dc26261a}
+.timer{position:sticky;top:64px;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:10px 16px;border-radius:16px;background:var(--card);border:1px solid var(--line);box-shadow:var(--sh);margin-bottom:14px;font-weight:800}
+.timer.low{color:var(--bad)}.ltr{direction:ltr;unicode-bidi:plaintext;text-align:right}
+.toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:#12122b;color:#fff;padding:12px 20px;border-radius:14px;z-index:99;box-shadow:var(--sh);max-width:90%}
+.q{margin-bottom:16px}.qn{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:10px;background:var(--pri);color:#fff;font-weight:800;margin-left:8px}
+.tpl{display:flex;align-items:center;gap:10px;padding:10px;border:1px solid var(--line);border-radius:14px;margin:8px 0}.tpl input[type=number]{width:70px}
+.hide{display:none}.big{font-size:44px;font-weight:800;color:var(--pri)}
+@media(max-width:600px){.hero{padding:34px 18px}.wrap{padding:14px 10px 70px}}
+</style></head>
+<body>
+<div class="top"><div class="logo" onclick="go('home')"><i><svg viewBox="0 0 64 64"><path d="M32 8l20 8v16c0 13-9 20-20 24C21 52 12 45 12 32V16z" fill="none" stroke="#fff" stroke-width="5" stroke-linejoin="round"/><path d="M22 33l8 8 14-16" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg></i>ضمير</div><div class="sp"></div>
+<button class="btn sec sm" id="thm" aria-label="الوضع الليلي">🌙</button><button class="btn sec sm hide" id="out">خروج</button></div>
+<div class="wrap" id="app"></div>
+<script>
+const $=s=>document.querySelector(s);let S=JSON.parse(localStorage.getItem('dm_s')||'null');
+if(localStorage.getItem('dm_t')==='dark')document.documentElement.dataset.t='dark';
+$('#thm').onclick=()=>{const d=document.documentElement.dataset.t==='dark';document.documentElement.dataset.t=d?'':'dark';localStorage.setItem('dm_t',d?'':'dark');};
+$('#out').onclick=()=>{S=null;localStorage.removeItem('dm_s');go('home');};
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function toast(m){const t=document.createElement('div');t.className='toast';t.textContent=m;document.body.appendChild(t);setTimeout(()=>t.remove(),3200);}
+async function api(p,body,method){const o={method:method||(body?'POST':'GET'),headers:{'content-type':'application/json'}};if(S)o.headers.authorization='Bearer '+S.token;if(body)o.body=JSON.stringify(body);
+ const r=await fetch(p,o);const j=await r.json().catch(()=>({}));if(!r.ok){if(r.status===401&&S&&!p.includes('login')&&!p.includes('join')&&!p.includes('register')){S=null;localStorage.removeItem('dm_s');go('home');}throw new Error(j.error||'حدث خطأ');}return j;}
+let timer=null,tabHandler=null;
+function stopAll(){clearInterval(timer);timer=null;if(tabHandler){document.removeEventListener('visibilitychange',tabHandler);tabHandler=null;}}
+function go(v,a){stopAll();$('#out').classList.toggle('hide',!S);window.scrollTo(0,0);
+ if(S&&v==='home')v=S.role==='teacher'?'tHome':'sHome';(V[v]||V.home)(a);}
+const set=h=>{$('#app').innerHTML=h;};
+const V={};
+V.home=()=>set(`<div class="hero"><h1>امتحانات بلا غش.. وبلا كاميرا</h1><p>كل طالب يحصل على أسئلة وأرقام مختلفة تلقائيًا، والمعلم يستلم تقرير تشابه الإجابات، والطالب يتدرب على نفس نمط الأسئلة.</p>
+<div class="row" style="justify-content:center"><button class="btn w" onclick="go('tAuth')">👩‍🏫 أنا معلم</button><button class="btn w" onclick="go('sAuth')">🎓 أنا طالب</button></div></div>
+<div class="grid g3" style="margin-top:20px">
+<div class="card"><div class="ic">🎲</div><h3>أسئلة فريدة لكل طالب</h3><div class="mut">نفس الفكرة بأرقام مختلفة، فلا فائدة من نقل الإجابة.</div></div>
+<div class="card"><div class="ic">🔍</div><h3>تقرير تشابه الإجابات</h3><div class="mut">يكشف من أجاب بإجابة زميله رغم اختلاف الأسئلة.</div></div>
+<div class="card"><div class="ic">🚀</div><h3>تدريب ذكي للطالب</h3><div class="mut">صعوبة تتدرج حسب مستواك مع نقاط وسلسلة إنجاز.</div></div></div>`);
+function authForm(role){const t=role==='teacher';set(`<div class="card" style="max-width:440px;margin:20px auto"><h2 style="margin-top:0">${t?'دخول المعلم':'دخول الطالب'}</h2>
+${t?'':'<label>كود الفصل</label><input id="code" class="ltr" placeholder="DMR-1234" autocapitalize="characters">'}
+<label>الاسم</label><input id="nm" autocomplete="username"><label>كلمة السر (4 أحرف على الأقل)</label><input id="pw" type="password" autocomplete="current-password">
+<div class="row" style="margin-top:18px">${t?'<button class="btn" id="b1">دخول</button><button class="btn sec" id="b2">حساب جديد</button>':'<button class="btn" id="b1">دخول / انضمام للفصل</button>'}</div>
+<p class="mut" style="font-size:13px">${t?'سيتم إنشاء كود فصل خاص بك للطلاب.':'أول مرة؟ اكتب كود الفصل من معلمك واسمك وكلمة سر تختارها.'}</p></div>`);
+ const run=async(path)=>{try{const body=t?{name:$('#nm').value,pin:$('#pw').value}:{code:$('#code').value,name:$('#nm').value,pin:$('#pw').value};const r=await api(path,body);S={token:r.token,role,name:r.name,code:r.code};localStorage.setItem('dm_s',JSON.stringify(S));go('home');}catch(e){toast(e.message);}};
+ $('#b1').onclick=()=>run(t?'/api/teacher/login':'/api/student/join');if(t)$('#b2').onclick=()=>run('/api/teacher/register');}
+V.tAuth=()=>authForm('teacher');V.sAuth=()=>authForm('student');
+// ---------- teacher
+V.tHome=async(tab)=>{tab=typeof tab==='string'?tab:'exams';let o;try{o=await api('/api/teacher/overview');}catch(e){return toast(e.message);}
+ set(`<div class="card" style="margin-bottom:16px"><div class="row"><div><div class="mut">أهلًا ${esc(o.name)}، كود الفصل</div><span class="code" id="cc">${esc(o.code)}</span></div><div class="sp"></div><button class="btn sec" id="cp">نسخ الكود</button></div></div>
+ <div class="tabs"><button data-t="exams">📝 الامتحانات (${o.exams.length})</button><button data-t="students">👥 الطلاب (${o.students.length})</button><button data-t="new">➕ امتحان جديد</button></div><div id="tb"></div>`);
+ $('#cp').onclick=()=>{navigator.clipboard&&navigator.clipboard.writeText(o.code);toast('تم نسخ الكود');};
+ document.querySelectorAll('.tabs button').forEach(b=>{b.classList.toggle('on',b.dataset.t===tab);b.onclick=()=>V.tHome(b.dataset.t);});
+ const tb=$('#tb');
+ if(tab==='exams'){tb.innerHTML=(o.exams.length?o.exams.map(e=>`<div class="card" style="margin-bottom:12px"><div class="row"><div><b>${esc(e.title)}</b><div class="mut">${e.count} سؤال · ${e.minutes} دقيقة · سلّم ${e.submitted}</div></div><div class="sp"></div><button class="btn sm" onclick="go('tRes','${e.id}')">النتائج والتشابه</button><button class="btn sec sm" onclick="delEx('${e.id}')">حذف</button></div></div>`).join(''):'<div class="card mut">لا توجد امتحانات. أنشئ أول امتحان أو جرّب بيانات تجريبية.</div>')+'<div style="margin-top:14px"><button class="btn sec" id="demo">🧪 إنشاء امتحان تجريبي (طلاب تجريبيون، أحدهم ينسخ)</button></div>';
+  $('#demo').onclick=async()=>{try{const r=await api('/api/teacher/demo',{});go('tRes',r.examId);}catch(e){toast(e.message);}};}
+ if(tab==='students'){tb.innerHTML=`<div class="card">${o.students.length?'<table><tr><th>الطالب</th><th>انضم</th></tr>'+o.students.map(s=>`<tr><td>${esc(s.name)}</td><td class="mut">${new Date(s.joined).toLocaleDateString('ar-EG')}</td></tr>`).join('')+'</table>':'<div class="mut">لم ينضم أحد بعد. شارك كود الفصل مع الطلاب.</div>'}</div>`;}
+ if(tab==='new')newExam(tb);};
+async function delEx(id){if(!confirm('حذف الامتحان ونتائجه؟'))return;try{await api('/api/teacher/exam/delete',{id});V.tHome('exams');}catch(e){toast(e.message);}}
+async function newExam(tb){const {templates}=await api('/api/templates');const lv=['','سهل','متوسط','صعب'];const ty={NUM:'رقمي',MCQ:'اختيار',TEXT:'مقالي'};
+ tb.innerHTML=`<div class="card"><label>عنوان الامتحان</label><input id="et" value="اختبار الرياضيات"><label>المدة (دقيقة)</label><input id="em" type="number" value="20" min="1" max="180">
+ <label>القوالب (عدد الأسئلة من كل قالب، الأرقام تتغير لكل طالب)</label>${templates.map(t=>`<div class="tpl"><div style="flex:1"><b>${esc(t.topic)}</b> <span class="pill">${lv[t.diff]}</span> <span class="pill warn">${ty[t.type]}</span><div class="mut" style="font-size:13px">${esc(t.sample)}</div></div><input type="number" min="0" max="10" value="0" data-id="${t.id}" aria-label="عدد"></div>`).join('')}
+ <div class="row" style="margin-top:14px"><button class="btn" id="mk">نشر الامتحان</button><span class="mut" id="tt"></span></div></div>`;
+ const upd=()=>{let n=0;tb.querySelectorAll('[data-id]').forEach(i=>n+=+i.value||0);$('#tt').textContent=n+' سؤال';};tb.querySelectorAll('[data-id]').forEach(i=>i.oninput=upd);
+ $('#mk').onclick=async()=>{const items=[...tb.querySelectorAll('[data-id]')].map(i=>({tid:i.dataset.id,count:+i.value||0})).filter(i=>i.count>0);try{await api('/api/teacher/exam',{title:$('#et').value,minutes:+$('#em').value,items});toast('تم نشر الامتحان');V.tHome('exams');}catch(e){toast(e.message);}};}
+V.tRes=async(id)=>{let r;try{r=await api('/api/teacher/results?id='+id);}catch(e){return toast(e.message);}
+ const fl=r.sim.filter(x=>x.flagged);
+ set(`<button class="btn sec sm" onclick="go('home')">← رجوع</button><h2>${esc(r.exam.title)}</h2>
+ <div class="grid g3"><div class="card"><div class="mut">سلّموا</div><div class="big">${r.rows.length}</div></div><div class="card"><div class="mut">متوسط الدرجات</div><div class="big">${r.avg}%</div></div><div class="card"><div class="mut">أزواج مشبوهة</div><div class="big" style="color:${fl.length?'var(--bad)':'var(--ok)'}">${fl.length}</div></div></div>
+ <h3>🔍 تقرير تشابه الإجابات</h3><div class="card">${r.sim.length?r.sim.slice(0,12).map(p=>`<div style="padding:10px 0;border-bottom:1px solid var(--line)"><div class="row"><b>${esc(p.a)} + ${esc(p.b)}</b><span class="pill ${p.flagged?'bad':'ok'}">${p.score}% ${p.flagged?'· يستحق المراجعة':''}</span></div><div class="bar" style="margin:6px 0"><i style="width:${p.score}%"></i></div><div class="mut" style="font-size:13px">إجابات منسوخة من مفتاح الآخر: ${p.copied} · نفس الخطأ: ${p.wrong}${p.detail.length?' — '+p.detail.map(d=>'س'+d.q+': '+esc(d.kind)).join('، '):''}</div></div>`).join(''):'<span class="mut">يلزم طالبان على الأقل سلّما الامتحان.</span>'}<p class="mut" style="font-size:13px">التشابه مؤشر للمراجعة وليس دليلًا قاطعًا.</p></div>
+ <h3>📊 النتائج</h3><div class="card" style="overflow:auto">${r.rows.length?'<table><tr><th>الطالب</th><th>الدرجة</th><th>الوقت</th><th>خروج من الصفحة</th></tr>'+r.rows.map(x=>`<tr><td>${esc(x.name)}</td><td><b>${x.total}</b> / ${x.max}</td><td class="mut">${Math.floor(x.seconds/60)}د ${x.seconds%60}ث</td><td>${x.switches?`<span class="pill warn">${x.switches}</span>`:'<span class="mut">0</span>'}</td></tr>`).join('')+'</table>':'<span class="mut">لا نتائج بعد.</span>'}</div>
+ <h3>🎯 نسبة النجاح لكل سؤال</h3><div class="card">${r.hard.map(h=>`<div class="row" style="margin:6px 0"><span style="width:50px">س${h.q}</span><div class="bar" style="flex:1"><i style="width:${h.pct}%"></i></div><span style="width:44px">${h.pct}%</span></div>`).join('')}</div>`);};
+// ---------- student
+V.sHome=async()=>{let h;try{h=await api('/api/student/home');}catch(e){return toast(e.message);}
+ set(`<div class="hero" style="padding:30px;text-align:right"><h1 style="font-size:30px">أهلًا ${esc(h.name)} 👋</h1><p style="margin:0">فصل ${esc(h.teacher)} · نقاط التدريب: <b>${h.points}</b></p></div>
+ <h3>📝 امتحاناتك</h3>${h.exams.length?h.exams.map(e=>`<div class="card" style="margin-bottom:12px"><div class="row"><div><b>${esc(e.title)}</b><div class="mut">${e.count} سؤال · ${e.minutes} دقيقة</div></div><div class="sp"></div>${e.status==='done'?`<button class="btn sec sm" onclick="go('review','${e.id}')">النتيجة والمراجعة</button>`:`<button class="btn sm" onclick="if(confirm('ستبدأ الامتحان والوقت سيعمل. متابعة؟'))go('take','${e.id}')">${e.status==='running'?'تابع الامتحان':'ابدأ'}</button>`}</div></div>`).join(''):'<div class="card mut">لا توجد امتحانات الآن.</div>'}
+ <h3>🚀 التدريب</h3><div class="card"><div class="mut">أسئلة بنفس نمط الامتحانات، تصعب كلما أجبت صح.</div>${Object.keys(h.topics).length?'<div style="margin-top:12px">'+Object.entries(h.topics).map(([k,v])=>`<div class="row" style="margin:6px 0"><span style="width:130px">${esc(k)}</span><div class="bar" style="flex:1"><i style="width:${Math.round(v.ok/v.n*100)}%"></i></div><span>${v.ok}/${v.n}</span></div>`).join('')+'</div>':''}<div style="margin-top:14px"><button class="btn" onclick="go('practice')">ابدأ التدريب</button></div></div>`);};
+V.take=async(id)=>{let d;try{d=await api('/api/student/start',{id});}catch(e){toast(e.message);return go('home');}
+ const ans={...d.answers};let sw=0,left=d.secondsLeft,done=false;
+ const draw=()=>set(`<div class="timer" id="tm"><span>${esc(d.title)}</span><span class="ltr" id="clk"></span></div>`+d.questions.map((q,i)=>`<div class="card q"><div><span class="qn">${i+1}</span><b>${esc(q.text)}</b></div>${q.type==='MCQ'?q.options.map(o=>`<button class="opt ${ans[i]===o?'on':''}" data-i="${i}" data-v="${esc(o)}">${esc(o)}</button>`).join(''):q.type==='NUM'?`<input class="ltr" inputmode="decimal" data-i="${i}" value="${esc(ans[i]||'')}" placeholder="اكتب الرقم" style="margin-top:10px">`:`<textarea rows="3" data-i="${i}" style="margin-top:10px" placeholder="اكتب إجابتك">${esc(ans[i]||'')}</textarea>`}</div>`).join('')+`<button class="btn" id="sub" style="width:100%;padding:14px">تسليم الامتحان</button>`);
+ draw();
+ const collect=()=>{document.querySelectorAll('input[data-i],textarea[data-i]').forEach(e=>{ans[e.dataset.i]=e.value;});};
+ $('#app').onclick=e=>{const b=e.target.closest('.opt');if(!b)return;ans[b.dataset.i]=b.dataset.v;document.querySelectorAll(`.opt[data-i="${b.dataset.i}"]`).forEach(x=>x.classList.toggle('on',x===b));};
+ const submit=async(auto)=>{if(done)return;collect();if(!auto&&!confirm('تسليم الامتحان الآن؟'))return;done=true;try{await api('/api/student/submit',{id,answers:ans,switches:sw});toast(auto?'انتهى الوقت وتم التسليم':'تم التسليم');go('review',id);}catch(e){done=false;toast(e.message);}};
+ $('#sub').onclick=()=>submit(false);
+ const clk=()=>{const m=Math.floor(left/60),s=left%60;$('#clk').textContent=`${m}:${String(s).padStart(2,'0')}`;$('#tm').classList.toggle('low',left<60);};clk();
+ let tick=0;timer=setInterval(async()=>{left--;if(left<=0){left=0;clk();return submit(true);}clk();if(++tick%15===0){collect();try{await api('/api/student/save',{id,answers:ans,switches:sw});}catch(e){}}},1000);
+ tabHandler=()=>{if(document.hidden){sw++;collect();api('/api/student/save',{id,answers:ans,switches:sw}).catch(()=>{});}else toast('تم تسجيل خروجك من صفحة الامتحان ('+sw+')');};document.addEventListener('visibilitychange',tabHandler);};
+V.review=async(id)=>{let r;try{r=await api('/api/student/review?id='+id);}catch(e){toast(e.message);return go('home');}
+ const pct=Math.round(r.total/r.max*100);
+ set(`<button class="btn sec sm" onclick="go('home')">← رجوع</button><div class="hero" style="margin:14px 0"><div style="font-size:18px">${esc(r.title)}</div><div style="font-size:56px;font-weight:800">${r.total} / ${r.max}</div><div>${pct}%${r.late?' · سُلّم متأخرًا':''}</div></div>`+r.items.map((q,i)=>`<div class="card q"><div><span class="qn">${i+1}</span><b>${esc(q.text)}</b> <span class="pill ${q.score>=1?'ok':q.score>0?'warn':'bad'}">${q.score>=1?'صحيح':q.score>0?'جزئي':'خطأ'}</span></div><div style="margin-top:8px">إجابتك: <b class="ltr">${esc(q.yours||'—')}</b></div><div>الصحيح: <b class="ltr">${esc(q.correct)}</b></div><div class="mut">${esc(q.explain)}</div></div>`).join(''));};
+V.practice=async()=>{let q;const load=async()=>{try{q=await api('/api/practice/next',{});}catch(e){return toast(e.message);}show();};
+ const show=()=>{set(`<button class="btn sec sm" onclick="go('home')">← رجوع</button><div class="card" style="margin-top:14px"><div class="row"><span class="pill">المستوى ${q.level}</span><span class="pill ok">⭐ ${q.points}</span><span class="pill warn">${esc(q.q.topic)}</span></div><h3 style="margin:14px 0">${esc(q.q.text)}</h3><div id="in">${q.q.type==='MCQ'?q.q.options.map(o=>`<button class="opt" data-v="${esc(o)}">${esc(o)}</button>`).join(''):'<input id="pa" class="ltr" inputmode="decimal" placeholder="اكتب الرقم"><button class="btn" id="ck" style="margin-top:12px">تحقق</button>'}</div><div id="fb"></div></div>`);
+  const ans=async v=>{try{const r=await api('/api/practice/answer',{tid:q.tid,seed:q.seed,answer:v});document.querySelectorAll('.opt').forEach(b=>{b.disabled=true;if(b.dataset.v===r.correct)b.classList.add('good');else if(b.dataset.v===v)b.classList.add('wrong');});
+   const ck=$('#ck');if(ck)ck.disabled=true;$('#fb').innerHTML=`<div style="margin-top:14px"><span class="pill ${r.ok?'ok':'bad'}">${r.ok?'أحسنت! ✔':'غير صحيح ✘، الصحيح '+esc(r.correct)}</span><p class="mut">${esc(r.explain)}</p><button class="btn" id="nx">السؤال التالي</button></div>`;$('#nx').onclick=load;}catch(e){toast(e.message);}};
+  document.querySelectorAll('.opt').forEach(b=>b.onclick=()=>ans(b.dataset.v));const ck=$('#ck');if(ck){ck.onclick=()=>ans($('#pa').value);$('#pa').onkeydown=e=>{if(e.key==='Enter')ck.click();};}};load();};
+go('home');
+</script></body></html>
